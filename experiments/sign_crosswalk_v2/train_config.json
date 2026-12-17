@@ -1,0 +1,53 @@
+{
+  "data_yaml": "data\\crosswalk_ready_20261211\\data.yaml",
+  "data_root": "C:\\Users\\Tahaa\\OneDrive\\Belgeler\\machine learning\\data\\crosswalk_ready_20261211",
+  "class_names": [
+    "crosswalk"
+  ],
+  "input_w": 512,
+  "input_h": 288,
+  "base_channels": 24,
+  "batch_size_used": 8,
+  "epochs": 100,
+  "patience": 18,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "nms_iou": 0.2,
+  "hflip": true,
+  "seed": 42,
+  "gpu_name": "NVIDIA GeForce GTX 1650",
+  "torch_version": "2.14.1+cu126",
+  "best_epoch": 33,
+  "val_ap50": 0.99049,
+  "val_ap75": 0.37189,
+  "val_ap50_95": 0.4301,
+  "val_threshold_info": {
+    "threshold": 0.2775,
+    "precision": 1.0,
+    "recall": 0.8611,
+    "f1": 0.9254,
+    "tp": 31,
+    "fp": 0,
+    "fn": 5,
+    "neg_fp": 0,
+    "neg_total": 21,
+    "entry_detected": 12,
+    "entry_total": 12,
+    "entry_recall": 1.0,
+    "prominent_recall": 1.0,
+    "exit_recall": 0.5455,
+    "tied_range": [
+      0.2775,
+      0.2775
+    ],
+    "pr_curve_suggested": {
+      "threshold": 0.2679,
+      "precision": 0.9696969985961914,
+      "recall": 0.8888888955116272,
+      "f1": 0.9275363087654114
+    }
+  },
+  "ckpt_out": "checkpoints\\sign_crosswalk_v2_512x288_best.pt",
+  "ckpt_sha256": "226ea844d003559a552114d501305ee812c40541ad13a67e90d912b5e3807c45",
+  "total_train_sec": 527.3
+}

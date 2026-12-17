@@ -1,0 +1,26 @@
+[ENV] torch=2.14.1+cu126 | gpu=NVIDIA GeForce GTX 1650 | param_device=cuda:0 | tensor_device=cuda:0
+[MODEL] SignCNN(num_classes=1, base_channels=24, stride=8) | params=526,350
+[DATA] train=444 | val=57 | input=512x288 | batch=8 | hflip=True
+Epoch 01/100 | tr_loss=6.1414 (obj=0.7271 box=2.6699) | val_loss=19.6512 | val_AP50=0.0896 | val_AP50:95=0.0204 | 17.4s *BEST*
+Epoch 02/100 | tr_loss=3.6463 (obj=0.6158 box=1.5086) | val_loss=2.5664 | val_AP50=0.4307 | val_AP50:95=0.1276 | 11.8s *BEST*
+Epoch 03/100 | tr_loss=3.0261 (obj=0.5384 box=1.2395) | val_loss=2.4832 | val_AP50=0.7072 | val_AP50:95=0.1464 | 10.9s *BEST*
+Epoch 05/100 | tr_loss=2.2588 (obj=0.5521 box=0.8524) | val_loss=1.3329 | val_AP50=0.3203 | val_AP50:95=0.0788 | 12.7s
+Epoch 09/100 | tr_loss=1.8406 (obj=0.4665 box=0.6865) | val_loss=1.1136 | val_AP50=0.7484 | val_AP50:95=0.2691 | 9.7s *BEST*
+Epoch 10/100 | tr_loss=1.8262 (obj=0.4503 box=0.6877) | val_loss=1.1690 | val_AP50=0.8158 | val_AP50:95=0.2306 | 10.2s *BEST*
+Epoch 11/100 | tr_loss=1.6563 (obj=0.4419 box=0.6067) | val_loss=0.8830 | val_AP50=0.8161 | val_AP50:95=0.2635 | 9.5s *BEST*
+Epoch 12/100 | tr_loss=1.6561 (obj=0.4243 box=0.6154) | val_loss=0.9567 | val_AP50=0.9157 | val_AP50:95=0.3576 | 10.3s *BEST*
+Epoch 15/100 | tr_loss=1.5839 (obj=0.4233 box=0.5802) | val_loss=1.0941 | val_AP50=0.7513 | val_AP50:95=0.2163 | 9.5s
+Epoch 20/100 | tr_loss=1.3874 (obj=0.3845 box=0.5014) | val_loss=0.8477 | val_AP50=0.8606 | val_AP50:95=0.3463 | 10.5s
+Epoch 21/100 | tr_loss=1.3717 (obj=0.3829 box=0.4944) | val_loss=0.9400 | val_AP50=0.9571 | val_AP50:95=0.3684 | 10.8s *BEST*
+Epoch 24/100 | tr_loss=1.3355 (obj=0.3731 box=0.4811) | val_loss=0.8024 | val_AP50=0.9689 | val_AP50:95=0.3753 | 10.4s *BEST*
+Epoch 25/100 | tr_loss=1.3088 (obj=0.3755 box=0.4666) | val_loss=1.4435 | val_AP50=0.8182 | val_AP50:95=0.2464 | 9.8s
+Epoch 30/100 | tr_loss=1.2650 (obj=0.3588 box=0.4530) | val_loss=0.8250 | val_AP50=0.6272 | val_AP50:95=0.2525 | 9.3s
+Epoch 33/100 | tr_loss=1.1804 (obj=0.3454 box=0.4175) | val_loss=0.8722 | val_AP50=0.9905 | val_AP50:95=0.4301 | 9.6s *BEST*
+Epoch 35/100 | tr_loss=1.1831 (obj=0.3603 box=0.4114) | val_loss=0.9586 | val_AP50=0.9358 | val_AP50:95=0.4505 | 10.4s
+Epoch 40/100 | tr_loss=1.0996 (obj=0.3413 box=0.3792) | val_loss=0.7283 | val_AP50=0.9722 | val_AP50:95=0.4369 | 11.1s
+Epoch 45/100 | tr_loss=1.0350 (obj=0.3338 box=0.3506) | val_loss=0.7515 | val_AP50=0.9196 | val_AP50:95=0.4114 | 9.1s
+Epoch 50/100 | tr_loss=1.0182 (obj=0.3157 box=0.3512) | val_loss=0.7117 | val_AP50=0.9422 | val_AP50:95=0.4514 | 9.5s
+Epoch 51/100 | tr_loss=1.0026 (obj=0.3174 box=0.3426) | val_loss=0.8540 | val_AP50=0.9481 | val_AP50:95=0.4539 | 13.2s
+[EARLY STOP] No validation AP improvement for 18 epochs (best epoch=33).
+[DONE] total=527.3s | best_epoch=33 | val_AP50=0.9905 | val_AP50:95=0.4301 | chosen_thr=0.2775 (val P=1.0000, R=0.8611, F1=0.9254, neg_fp=0/21, entry=12/12)
+[CKPT] path=checkpoints\sign_crosswalk_v2_512x288_best.pt | sha256=226ea844d003559a552114d501305ee812c40541ad13a67e90d912b5e3807c45

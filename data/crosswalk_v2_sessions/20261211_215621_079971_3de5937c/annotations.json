@@ -1,0 +1,185 @@
+{
+  "session_id": "20261211_215621_079971_3de5937c",
+  "name": "yaya gecidi 4",
+  "split": "validation",
+  "created_at": "2026-12-11T18:56:21.079917+00:00",
+  "updated_at": "2026-12-11T19:04:06.034663+00:00",
+  "frames": [
+    {
+      "frame_id": "cw_00001_58f04dd0",
+      "filename": "cw_00001_58f04dd0.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00001_58f04dd0.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T18:57:43.459900+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 0.0,
+          "y": 6.33,
+          "w": 460.23,
+          "h": 233.89
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00002_983a92ba",
+      "filename": "cw_00002_983a92ba.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00002_983a92ba.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T18:58:55.088584+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 533.16,
+          "h": 85.55
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00003_29e27467",
+      "filename": "cw_00003_29e27467.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00003_29e27467.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T18:59:21.219063+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 891.54,
+          "y": 0.0,
+          "w": 388.46,
+          "h": 89.32
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00004_3efa2f57",
+      "filename": "cw_00004_3efa2f57.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00004_3efa2f57.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T18:59:55.228068+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 401.13,
+          "y": 128.3,
+          "w": 768.31,
+          "h": 215.03
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00005_71cc3204",
+      "filename": "cw_00005_71cc3204.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00005_71cc3204.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T19:00:22.465628+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 95.57,
+          "y": 387.34,
+          "w": 1083.93,
+          "h": 330.71
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00006_6197b751",
+      "filename": "cw_00006_6197b751.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00006_6197b751.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T19:00:53.594002+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 250.24,
+          "y": 515.6,
+          "w": 1029.76,
+          "h": 204.4
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00007_7c84e97c",
+      "filename": "cw_00007_7c84e97c.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00007_7c84e97c.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T19:01:24.234608+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "crosswalk",
+      "boxes": [
+        {
+          "class": "crosswalk",
+          "x": 0.0,
+          "y": 442.67,
+          "w": 1053.75,
+          "h": 277.33
+        }
+      ]
+    },
+    {
+      "frame_id": "cw_00008_448e811c",
+      "filename": "cw_00008_448e811c.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00008_448e811c.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T19:03:47.574742+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "boxes": []
+    },
+    {
+      "frame_id": "cw_00009_3e005e4b",
+      "filename": "cw_00009_3e005e4b.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00009_3e005e4b.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T19:03:54.911456+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "boxes": []
+    },
+    {
+      "frame_id": "cw_00010_52f35548",
+      "filename": "cw_00010_52f35548.jpg",
+      "image_relpath": "data/crosswalk/sessions/20261211_215621_079971_3de5937c/raw/cw_00010_52f35548.jpg",
+      "session_id": "20261211_215621_079971_3de5937c",
+      "split": "validation",
+      "captured_at": "2026-12-11T19:04:03.730908+00:00",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "boxes": []
+    }
+  ]
+}

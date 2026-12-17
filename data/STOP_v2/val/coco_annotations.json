@@ -1,0 +1,1323 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00001_3fc7a0a3.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:15:38.638647+00:00"
+    },
+    {
+      "id": 2,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00002_f854c675.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:15:52.651178+00:00"
+    },
+    {
+      "id": 3,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00003_d37a29f3.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:16:00.947469+00:00"
+    },
+    {
+      "id": 4,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00004_b88646f9.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:16:10.925274+00:00"
+    },
+    {
+      "id": 5,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00005_018ba44b.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:16:19.535850+00:00"
+    },
+    {
+      "id": 6,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00006_cd7a43fb.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:16:58.465594+00:00"
+    },
+    {
+      "id": 7,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00007_92e82209.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:17:10.157938+00:00"
+    },
+    {
+      "id": 8,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00008_d3fc770a.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:17:43.054670+00:00"
+    },
+    {
+      "id": 9,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00009_202f2f9d.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:17:53.167338+00:00"
+    },
+    {
+      "id": 10,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00010_a9871b25.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:18:10.513758+00:00"
+    },
+    {
+      "id": 11,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00011_1f7f828f.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:18:28.762212+00:00"
+    },
+    {
+      "id": 12,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00012_24762854.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:18:43.123505+00:00"
+    },
+    {
+      "id": 13,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00013_d71580df.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:18:52.987488+00:00"
+    },
+    {
+      "id": 14,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00014_0b08b656.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:19:18.906218+00:00"
+    },
+    {
+      "id": 15,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00015_99f824d3.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:19:26.037206+00:00"
+    },
+    {
+      "id": 16,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00016_ac684730.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:19:56.674243+00:00"
+    },
+    {
+      "id": 17,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00017_02663837.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:20:06.891901+00:00"
+    },
+    {
+      "id": 18,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00018_44a2547a.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:20:14.519114+00:00"
+    },
+    {
+      "id": 19,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00019_c63d4ead.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:20:26.983022+00:00"
+    },
+    {
+      "id": 20,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00020_8a5b679c.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:21:04.643749+00:00"
+    },
+    {
+      "id": 21,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00021_1925f14a.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:21:13.142684+00:00"
+    },
+    {
+      "id": 22,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00022_aecb7f7b.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:21:25.487081+00:00"
+    },
+    {
+      "id": 23,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00023_f2fc2238.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:21:48.495495+00:00"
+    },
+    {
+      "id": 24,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00024_d0c65567.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:22:13.410042+00:00"
+    },
+    {
+      "id": 25,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00025_bf1bec57.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:22:32.405320+00:00"
+    },
+    {
+      "id": 26,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00026_2f96ddd4.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:22:49.682139+00:00"
+    },
+    {
+      "id": 27,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00027_a97aa1f9.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:22:59.129820+00:00"
+    },
+    {
+      "id": 28,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00028_ba8748bb.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:23:09.945756+00:00"
+    },
+    {
+      "id": 29,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00029_833fb90c.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:23:26.907992+00:00"
+    },
+    {
+      "id": 30,
+      "file_name": "images/20261209_031515_598655_2ae19432/f_00030_540f8f2d.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261209_031515_598655_2ae19432",
+      "session_name": "stop_validation",
+      "status": "stop",
+      "captured_at": "2026-12-09T00:23:45.173352+00:00"
+    },
+    {
+      "id": 475,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00003_df5b6578.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:41:46.141026+00:00"
+    },
+    {
+      "id": 476,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00005_9e22d27c.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:41:48.182961+00:00"
+    },
+    {
+      "id": 477,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00009_8b8d8c21.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:41:52.263004+00:00"
+    },
+    {
+      "id": 478,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00014_11a1ff82.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:41:57.360278+00:00"
+    },
+    {
+      "id": 479,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00017_3bb13c82.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:00.426980+00:00"
+    },
+    {
+      "id": 480,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00019_df171790.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:02.472717+00:00"
+    },
+    {
+      "id": 481,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00024_6cab9c14.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:07.591791+00:00"
+    },
+    {
+      "id": 482,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00027_3c436cb0.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:10.664177+00:00"
+    },
+    {
+      "id": 483,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00031_aca8ba60.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:14.747346+00:00"
+    },
+    {
+      "id": 484,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00034_0d7ac898.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:17.814689+00:00"
+    },
+    {
+      "id": 485,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00036_77b92d7c.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:19.856907+00:00"
+    },
+    {
+      "id": 486,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00039_659382cc.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:22.923352+00:00"
+    },
+    {
+      "id": 487,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00042_f7f21a8f.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:25.990291+00:00"
+    },
+    {
+      "id": 488,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00045_e5230571.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:29.058002+00:00"
+    },
+    {
+      "id": 489,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00049_2d520b74.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:33.128299+00:00"
+    },
+    {
+      "id": 490,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00051_4bdc7d89.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:35.172719+00:00"
+    },
+    {
+      "id": 491,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00056_5be6ac05.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:40.276348+00:00"
+    },
+    {
+      "id": 492,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00059_63486cee.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:43.330494+00:00"
+    },
+    {
+      "id": 493,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00062_97fd90a0.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:46.397085+00:00"
+    },
+    {
+      "id": 494,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00067_5010087c.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:51.501274+00:00"
+    },
+    {
+      "id": 495,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00069_48d2962d.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:53.553912+00:00"
+    },
+    {
+      "id": 496,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00073_d3224977.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:42:57.627201+00:00"
+    },
+    {
+      "id": 497,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00077_a3f98414.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:01.712305+00:00"
+    },
+    {
+      "id": 498,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00082_ea0c37c5.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:06.820900+00:00"
+    },
+    {
+      "id": 499,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00085_cc8872a2.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:09.881932+00:00"
+    },
+    {
+      "id": 500,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00088_fe1269d3.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:12.930933+00:00"
+    },
+    {
+      "id": 501,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00091_3e4a13a3.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:16.020009+00:00"
+    },
+    {
+      "id": 502,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00094_bb387adc.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:19.083882+00:00"
+    },
+    {
+      "id": 503,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00097_0ce5de4f.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:22.153001+00:00"
+    },
+    {
+      "id": 504,
+      "file_name": "images/20261209_024144_053349_d8c91576/f_00103_d7eefb30.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "20261209_024144_053349_d8c91576",
+      "captured_at": "2026-12-08T23:43:28.276848+00:00"
+    },
+    {
+      "id": 674,
+      "file_name": "images/fake_stop_validation/f_00001_67698072.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:29:30.795625+00:00"
+    },
+    {
+      "id": 675,
+      "file_name": "images/fake_stop_validation/f_00002_800a7ea6.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:29:34.390306+00:00"
+    },
+    {
+      "id": 676,
+      "file_name": "images/fake_stop_validation/f_00004_4adac193.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:29:44.060481+00:00"
+    },
+    {
+      "id": 677,
+      "file_name": "images/fake_stop_validation/f_00005_6aeae176.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:29:46.930726+00:00"
+    },
+    {
+      "id": 678,
+      "file_name": "images/fake_stop_validation/f_00006_d9436030.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:29:51.557146+00:00"
+    },
+    {
+      "id": 679,
+      "file_name": "images/fake_stop_validation/f_00007_c8f8642b.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:29:57.369758+00:00"
+    },
+    {
+      "id": 680,
+      "file_name": "images/fake_stop_validation/f_00010_2ea54867.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:30:25.499590+00:00"
+    },
+    {
+      "id": 681,
+      "file_name": "images/fake_stop_validation/f_00011_91aaffcc.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:30:31.900761+00:00"
+    },
+    {
+      "id": 682,
+      "file_name": "images/fake_stop_validation/f_00012_b878b57a.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:30:35.300544+00:00"
+    },
+    {
+      "id": 683,
+      "file_name": "images/fake_stop_validation/f_00013_b534eb7c.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:30:48.544914+00:00"
+    },
+    {
+      "id": 684,
+      "file_name": "images/fake_stop_validation/f_00014_4450f356.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:30:56.811305+00:00"
+    },
+    {
+      "id": 685,
+      "file_name": "images/fake_stop_validation/f_00018_b623e18e.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:34:42.055638+00:00"
+    },
+    {
+      "id": 686,
+      "file_name": "images/fake_stop_validation/f_00022_a6f25e19.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:35:24.300741+00:00"
+    },
+    {
+      "id": 687,
+      "file_name": "images/fake_stop_validation/f_00023_ae726314.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:36:08.504060+00:00"
+    },
+    {
+      "id": 688,
+      "file_name": "images/fake_stop_validation/f_00025_92a10a63.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:36:18.424411+00:00"
+    },
+    {
+      "id": 689,
+      "file_name": "images/fake_stop_validation/f_00027_dbdfceb1.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:37:07.927701+00:00"
+    },
+    {
+      "id": 690,
+      "file_name": "images/fake_stop_validation/f_00029_31f86bc5.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:37:21.297280+00:00"
+    },
+    {
+      "id": 691,
+      "file_name": "images/fake_stop_validation/f_00030_db462d25.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:37:27.989877+00:00"
+    },
+    {
+      "id": 692,
+      "file_name": "images/fake_stop_validation/f_00031_c82b9371.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:37:31.298196+00:00"
+    },
+    {
+      "id": 693,
+      "file_name": "images/fake_stop_validation/f_00032_1238bafa.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:37:43.419709+00:00"
+    },
+    {
+      "id": 694,
+      "file_name": "images/fake_stop_validation/f_00033_92b5b43b.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:18.801798+00:00"
+    },
+    {
+      "id": 695,
+      "file_name": "images/fake_stop_validation/f_00034_62986b0a.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:22.981732+00:00"
+    },
+    {
+      "id": 696,
+      "file_name": "images/fake_stop_validation/f_00035_d0dff606.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:31.806232+00:00"
+    },
+    {
+      "id": 697,
+      "file_name": "images/fake_stop_validation/f_00036_5ee02034.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:38.435257+00:00"
+    },
+    {
+      "id": 698,
+      "file_name": "images/fake_stop_validation/f_00037_4ba2f5e7.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:45.629965+00:00"
+    },
+    {
+      "id": 699,
+      "file_name": "images/fake_stop_validation/f_00038_0283ae52.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:49.934529+00:00"
+    },
+    {
+      "id": 700,
+      "file_name": "images/fake_stop_validation/f_00039_5777edcd.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:53.038852+00:00"
+    },
+    {
+      "id": 701,
+      "file_name": "images/fake_stop_validation/f_00040_e0c9e58c.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:40:57.015794+00:00"
+    },
+    {
+      "id": 702,
+      "file_name": "images/fake_stop_validation/f_00041_2efc76cf.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:01.792962+00:00"
+    },
+    {
+      "id": 703,
+      "file_name": "images/fake_stop_validation/f_00042_f56e1713.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:12.047518+00:00"
+    },
+    {
+      "id": 704,
+      "file_name": "images/fake_stop_validation/f_00043_4a47a8c1.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:33.776329+00:00"
+    },
+    {
+      "id": 705,
+      "file_name": "images/fake_stop_validation/f_00044_813cc919.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:38.298655+00:00"
+    },
+    {
+      "id": 706,
+      "file_name": "images/fake_stop_validation/f_00045_b9a8eba0.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:42.560384+00:00"
+    },
+    {
+      "id": 707,
+      "file_name": "images/fake_stop_validation/f_00046_626c508b.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:51.809396+00:00"
+    },
+    {
+      "id": 708,
+      "file_name": "images/fake_stop_validation/f_00047_8967b2d9.jpg",
+      "width": 1280,
+      "height": 720,
+      "status": "negative",
+      "session_id": "fake_stop_validation",
+      "session_name": "fake_stop_validation",
+      "captured_at": "2026-12-16T22:41:58.877075+00:00"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        92.38,
+        0.66,
+        106.15,
+        70.76
+      ],
+      "area": 7511.174000000001,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        54.38,
+        3.28,
+        116.63,
+        120.56
+      ],
+      "area": 14060.9128,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        54.38,
+        28.17,
+        117.94,
+        121.87
+      ],
+      "area": 14373.3478,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        32.1,
+        100.25,
+        131.05,
+        133.66
+      ],
+      "area": 17516.143,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        5.9,
+        118.59,
+        136.28,
+        138.91
+      ],
+      "area": 18930.6548,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        49.14,
+        17.69,
+        145.46,
+        137.6
+      ],
+      "area": 20015.296,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        8.52,
+        59.62,
+        158.56,
+        146.77
+      ],
+      "area": 23271.8512,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        0.66,
+        110.73,
+        170.35,
+        155.94
+      ],
+      "area": 26564.378999999997,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        206.39,
+        84.52,
+        165.11,
+        150.7
+      ],
+      "area": 24882.077,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        98.94,
+        54.38,
+        155.93,
+        142.84
+      ],
+      "area": 22273.041200000003,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        32.1,
+        121.21,
+        182.15,
+        154.64
+      ],
+      "area": 28167.676,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        146.11,
+        171.01,
+        155.94
+      ],
+      "area": 26667.2994,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        222.11,
+        122.53,
+        171.67,
+        150.69
+      ],
+      "area": 25868.952299999997,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        173.63,
+        91.07,
+        169.04,
+        169.05
+      ],
+      "area": 28576.212,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        0.66,
+        271.91,
+        205.73,
+        195.26
+      ],
+      "area": 40170.839799999994,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        265.36,
+        0.0,
+        144.14,
+        123.84
+      ],
+      "area": 17850.297599999998,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        216.87,
+        43.9,
+        145.46,
+        125.8
+      ],
+      "area": 18298.868000000002,
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        135.63,
+        125.15,
+        169.04,
+        131.04
+      ],
+      "area": 22151.001599999996,
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        1.97,
+        270.6,
+        199.18,
+        145.46
+      ],
+      "area": 28972.722800000003,
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        3.28,
+        240.46,
+        112.69,
+        140.22
+      ],
+      "area": 15801.3918,
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        3.28,
+        256.19,
+        132.35,
+        144.15
+      ],
+      "area": 19078.2525,
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        91.07,
+        0.0,
+        132.35,
+        75.35
+      ],
+      "area": 9972.572499999998,
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        1.97,
+        127.77,
+        120.55,
+        128.42
+      ],
+      "area": 15481.030999999997,
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        1.97,
+        185.43,
+        66.83,
+        119.25
+      ],
+      "area": 7969.4775,
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 25,
+      "category_id": 1,
+      "bbox": [
+        267.98,
+        37.35,
+        148.07,
+        125.8
+      ],
+      "area": 18627.206,
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        367.57,
+        1.97,
+        115.31,
+        140.21
+      ],
+      "area": 16167.6151,
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 27,
+      "category_id": 1,
+      "bbox": [
+        281.08,
+        67.49,
+        128.42,
+        141.52
+      ],
+      "area": 18173.9984,
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        30.79,
+        163.15,
+        157.25,
+        152.01
+      ],
+      "area": 23903.5725,
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 29,
+      "category_id": 1,
+      "bbox": [
+        1.97,
+        389.85,
+        127.1,
+        146.77
+      ],
+      "area": 18654.467,
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 30,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        147.42,
+        91.07,
+        128.43
+      ],
+      "area": 11696.1201,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "stop",
+      "supercategory": "traffic_sign"
+    }
+  ]
+}

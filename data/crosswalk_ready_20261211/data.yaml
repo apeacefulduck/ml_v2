@@ -1,0 +1,6 @@
+path: C:/Users/Tahaa/OneDrive/Belgeler/machine learning/data/crosswalk_ready_20261211
+train: images/train
+val: images/validation
+test: images/test
+names:
+  0: crosswalk

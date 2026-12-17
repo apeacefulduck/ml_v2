@@ -1,0 +1,55 @@
+{
+  "arch": "SignCNN",
+  "num_classes": 1,
+  "class_names": [
+    "stop"
+  ],
+  "base_channels": 24,
+  "stride": 8,
+  "input_w": 512,
+  "input_h": 288,
+  "preprocess": {
+    "type": "letterbox",
+    "pad_value": 114,
+    "crop_top_frac": 0.0,
+    "color": "RGB",
+    "scale_0_1": true
+  },
+  "conf_thresh": 0.6739,
+  "nms_iou": 0.45,
+  "best_epoch": 36,
+  "best_val_ap50": 1.0,
+  "best_val_ap50_95": 0.8763725811537855,
+  "val_metrics_at_thresh": {
+    "conf_thresh": 0.6739,
+    "iou_thresh": 0.5,
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "pos_frames_total": 30,
+    "pos_frames_detected": 30,
+    "pos_frame_detection_rate": 1.0,
+    "neg_frames_total": 65,
+    "neg_frames_false_alarm": 0,
+    "neg_frame_false_alarm_rate": 0.0
+  },
+  "train_config": {
+    "data_root": "data\\STOP_v2",
+    "batch_size": 8,
+    "epochs_max": 80,
+    "epochs_ran": 51,
+    "patience": 15,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "gpu_name": "NVIDIA GeForce GTX 1650",
+    "param_device": "cuda:0",
+    "tensor_device": "cuda:0",
+    "torch_version": "2.14.1+cu126",
+    "params": 526350,
+    "train_seconds": 760.13
+  }
+}

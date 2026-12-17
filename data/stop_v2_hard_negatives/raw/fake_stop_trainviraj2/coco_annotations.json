@@ -1,0 +1,457 @@
+{
+  "info": {
+    "description": "Otonom RC Arac STOP Tabelasi Veri Kumesi",
+    "version": "1.0",
+    "date_created": "2026-12-16T22:50:29.057490+00:00"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "stop",
+      "supercategory": "traffic_sign"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00001_d32c6c5a.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:12:50.432388+00:00"
+    },
+    {
+      "id": 2,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00002_3b7edfc7.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:13:07.410882+00:00"
+    },
+    {
+      "id": 3,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00003_52e12c0e.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:13:32.791623+00:00"
+    },
+    {
+      "id": 4,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00004_6c9fd093.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:13:37.326253+00:00"
+    },
+    {
+      "id": 5,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00005_3d975d21.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:13:40.420833+00:00"
+    },
+    {
+      "id": 6,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00006_42d3f247.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:13:46.498407+00:00"
+    },
+    {
+      "id": 7,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00007_79869c72.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:07.448537+00:00"
+    },
+    {
+      "id": 8,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00008_9af32434.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:11.059578+00:00"
+    },
+    {
+      "id": 9,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00009_6df0904f.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:14.943082+00:00"
+    },
+    {
+      "id": 10,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00010_a8e00f6e.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:21.045540+00:00"
+    },
+    {
+      "id": 11,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00011_8c2c299b.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:24.418856+00:00"
+    },
+    {
+      "id": 12,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00012_985d210a.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:27.632701+00:00"
+    },
+    {
+      "id": 13,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00013_319d3111.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:30.962590+00:00"
+    },
+    {
+      "id": 14,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00014_c8c06640.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:34.414918+00:00"
+    },
+    {
+      "id": 15,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00015_7313ca6b.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:38.771056+00:00"
+    },
+    {
+      "id": 16,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00016_6b15c5e2.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:52.767237+00:00"
+    },
+    {
+      "id": 17,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00017_977a4c6d.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:14:56.851595+00:00"
+    },
+    {
+      "id": 18,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00018_99f0b337.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:07.076089+00:00"
+    },
+    {
+      "id": 19,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00019_afd8da35.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:11.561594+00:00"
+    },
+    {
+      "id": 20,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00020_b68c25b0.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:17.868360+00:00"
+    },
+    {
+      "id": 21,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00021_147d94c6.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:39.409045+00:00"
+    },
+    {
+      "id": 22,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00022_d2fdd77c.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:43.271382+00:00"
+    },
+    {
+      "id": 23,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00023_8bd28b36.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:47.133191+00:00"
+    },
+    {
+      "id": 24,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00024_2f12a4a0.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:53.410601+00:00"
+    },
+    {
+      "id": 25,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00025_26b2ee52.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:15:57.312265+00:00"
+    },
+    {
+      "id": 26,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00026_97dff80e.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:16:02.420834+00:00"
+    },
+    {
+      "id": 27,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00027_5b24b73e.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:16:07.463041+00:00"
+    },
+    {
+      "id": 28,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00028_d91a7cb4.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:16:13.433390+00:00"
+    },
+    {
+      "id": 29,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00029_08ca8396.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:16:34.512469+00:00"
+    },
+    {
+      "id": 30,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00030_3ff93cc3.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:16:50.941209+00:00"
+    },
+    {
+      "id": 31,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00031_7c596fa3.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:08.009360+00:00"
+    },
+    {
+      "id": 32,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00032_19c1c5cd.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:15.327301+00:00"
+    },
+    {
+      "id": 33,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00033_f1a8c6dd.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:21.411372+00:00"
+    },
+    {
+      "id": 34,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00034_c3c4e570.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:24.803634+00:00"
+    },
+    {
+      "id": 35,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00035_279b17e4.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:36.306321+00:00"
+    },
+    {
+      "id": 36,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00036_44fde238.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:39.610637+00:00"
+    },
+    {
+      "id": 37,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00037_6f9ee241.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:43.995589+00:00"
+    },
+    {
+      "id": 38,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00038_0738984b.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:53.443147+00:00"
+    },
+    {
+      "id": 39,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00039_16683780.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:17:58.568458+00:00"
+    },
+    {
+      "id": 40,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00040_6131ae64.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:18:27.339146+00:00"
+    },
+    {
+      "id": 41,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00041_caeb439a.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:18:32.748057+00:00"
+    },
+    {
+      "id": 42,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00042_8271c8be.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:18:49.543562+00:00"
+    },
+    {
+      "id": 43,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00043_d8deadcc.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:18:56.062752+00:00"
+    },
+    {
+      "id": 44,
+      "file_name": "images/20261217_011247_459227_3785c4e5/f_00044_84ecf1bd.jpg",
+      "width": 1280,
+      "height": 720,
+      "session_id": "20261217_011247_459227_3785c4e5",
+      "session_name": "fake_stop_trainviraj2",
+      "status": "negative",
+      "captured_at": "2026-12-16T22:19:05.442391+00:00"
+    }
+  ],
+  "annotations": []
+}
