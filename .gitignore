@@ -1,0 +1,33 @@
+# Python / Sanal ortam
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Gizli anahtarlar ve ortam dosyalari
+*.env
+!*.env.example
+*.credentials
+*.key
+*.pem
+
+# Gunlukler ve gecici dosyalar
+logs/
+*.tmp
+*.bak
+
+# Isletim sistemi / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Opsiyonel: GitHub Free LFS kotasini (1 GB) asmamak icin ---
+# Buyuk ham video ve arsiv dosyalarini push etmek istemiyorsaniz
+# asagidaki satirlardaki '#' isaretini kaldirabilirsiniz:
+# data/**/*.avi
+# data/**/*.mp4
+# data/**/*.zip
